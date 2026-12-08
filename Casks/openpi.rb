@@ -1,13 +1,13 @@
 cask "openpi" do
-  version "0.3.0"
+  version "0.4.0"
 
   on_arm do
-    sha256 "013ea1deaf5120edd21a81fb170c8761a368743a122c10d4de306e92d51075ea"
+    sha256 "1e79d0d6fc294ec802f13d65adcc46fbdfba94295c6d79a19dc2c2a1021949e1"
 
     url "https://github.com/heyhuynhgiabuu/openpi/releases/download/v#{version}/OpenPi-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "3d4349c2b215a2f1c13b1c134f64826a8cf65d0712f15030378a0ad601cd49be"
+    sha256 "7c47835aefe17e5fda00a11a0ff6ea9e29be857ddd0dc6cb574d7ddd27b44b5c"
 
     url "https://github.com/heyhuynhgiabuu/openpi/releases/download/v#{version}/OpenPi-#{version}-x64.dmg"
   end
